@@ -36,7 +36,6 @@ h1 {
 .bottone {
   text-align: center;
   text-transform: capitalize;
-  text-decoration: none;
   font-size: 18px;
   font-weight: bold;
   color: rgb(255, 255, 255);
@@ -51,8 +50,6 @@ h1 {
   border-width: 2px;
   border-color: rgb(100, 90, 120);
   border-radius: 8px;
-  
-  cursor: pointer;
 }
 
 .bottone:hover {
