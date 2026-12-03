@@ -1,14 +1,6 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-    <meta charset="utf-8">
-    <title>smartFridge</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
-</head>
-<body>
+{% extends "base.html" %}
 
-    <div class="titolo">SmartFridge</div>
-
+{% block content %}
     <h1>Seleziona gli ingredienti</h1>
 
     <form action="{{ url_for('ricerca') }}" method="get">
@@ -53,6 +45,4 @@
         </div>
 
     </form>
-
-</body>
-</html>
+{% endblock %}
