@@ -1,14 +1,6 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-    <meta charset="utf-8">
-    <title>smartFridge</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
-</head>
-<body>
+{% extends "base.html" %}
 
-    <div class="titolo">SmartFridge</div>
-
+{% block content %}
     <div class="caselle">
         <p>in questa pagina ci saranno le ricette in base agli ingredienti selezionati</p>
     </div>
@@ -16,6 +8,4 @@
     <div class="centro">
         <a href="{{ url_for('home') }}" class="bottone">Indietro</a>
     </div>
-
-</body>
-</html>
+{% endblock %}
