@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>smartFridge</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 </head>
 <body>
 
@@ -11,44 +11,48 @@
 
     <h1>Seleziona gli ingredienti</h1>
 
-    <h2>Ingredienti di base:</h2>
-    <div class="caselle">
-        <label><input type="checkbox" value="uova"> Uova</label><br>
-        <label><input type="checkbox" value="farina"> Farina</label><br>
-        <label><input type="checkbox" value="latte"> Latte</label><br>
-        <label><input type="checkbox" value="burro"> Burro</label><br>
-        <label><input type="checkbox" value="riso"> Riso</label><br>
-        <label><input type="checkbox" value="olio"> Olio d'oliva</label><br>
-        <label><input type="checkbox" value="sale"> Sale</label><br>
-        <label><input type="checkbox" value="pepe"> Pepe</label>
-    </div>
+    <form action="{{ url_for('ricerca') }}" method="get">
 
-    <h2>Primi e panetteria:</h2>
-    <div class="caselle">
-        <label><input type="checkbox" value="pasta"> Pasta</label><br>
-        <label><input type="checkbox" value="pane"> Pane</label><br>
-        <label><input type="checkbox" value="patate"> Patate</label><br>
-        <label><input type="checkbox" value="cipolla"> Cipolla</label><br>
-        <label><input type="checkbox" value="aglio"> Aglio</label>
-    </div>
+        <fieldset class="caselle">
+            <legend>Ingredienti di base:</legend>
+            <label><input type="checkbox" name="ingredienti" value="uova"> Uova</label>
+            <label><input type="checkbox" name="ingredienti" value="farina"> Farina</label>
+            <label><input type="checkbox" name="ingredienti" value="latte"> Latte</label>
+            <label><input type="checkbox" name="ingredienti" value="burro"> Burro</label>
+            <label><input type="checkbox" name="ingredienti" value="riso"> Riso</label>
+            <label><input type="checkbox" name="ingredienti" value="olio"> Olio d'oliva</label>
+            <label><input type="checkbox" name="ingredienti" value="sale"> Sale</label>
+            <label><input type="checkbox" name="ingredienti" value="pepe"> Pepe</label>
+        </fieldset>
 
-    <h2>Latticini e formaggi:</h2>
-    <div class="caselle">
-        <label><input type="checkbox" value="formaggio"> Formaggio grattugiato</label><br>
-        <label><input type="checkbox" value="mozzarella"> Mozzarella</label><br>
-        <label><input type="checkbox" value="panna"> Panna da cucina</label>
-    </div>
+        <fieldset class="caselle">
+            <legend>Primi e panetteria:</legend>
+            <label><input type="checkbox" name="ingredienti" value="pasta"> Pasta</label>
+            <label><input type="checkbox" name="ingredienti" value="pane"> Pane</label>
+            <label><input type="checkbox" name="ingredienti" value="patate"> Patate</label>
+            <label><input type="checkbox" name="ingredienti" value="cipolla"> Cipolla</label>
+            <label><input type="checkbox" name="ingredienti" value="aglio"> Aglio</label>
+        </fieldset>
 
-    <h2>Conserve e condimenti:</h2>
-    <div class="caselle">
-        <label><input type="checkbox" value="passata"> Passata di pomodoro</label><br>
-        <label><input type="checkbox" value="tonno_scatola"> Tonno in scatola</label><br>
-        <label><input type="checkbox" value="origano"> Origano</label>
-    </div>
+        <fieldset class="caselle">
+            <legend>Latticini e formaggi:</legend>
+            <label><input type="checkbox" name="ingredienti" value="formaggio"> Formaggio grattugiato</label>
+            <label><input type="checkbox" name="ingredienti" value="mozzarella"> Mozzarella</label>
+            <label><input type="checkbox" name="ingredienti" value="panna"> Panna da cucina</label>
+        </fieldset>
 
-    <div class="bottone">
-        <a href="pagina_ricerca.html" style="color: inherit; text-decoration: none;">Ricerca</a>
-    </div>
+        <fieldset class="caselle">
+            <legend>Conserve e condimenti:</legend>
+            <label><input type="checkbox" name="ingredienti" value="passata"> Passata di pomodoro</label>
+            <label><input type="checkbox" name="ingredienti" value="tonno_scatola"> Tonno in scatola</label>
+            <label><input type="checkbox" name="ingredienti" value="origano"> Origano</label>
+        </fieldset>
+
+        <div class="centro">
+            <button type="submit" class="bottone">Ricerca</button>
+        </div>
+
+    </form>
 
 </body>
 </html>
