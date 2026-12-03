@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
     <meta charset="utf-8">
-    <title>smartFridge - Ricerca</title>
+    <title>smartFridge</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 </head>
 <body>
@@ -10,17 +10,7 @@
     <div class="titolo">SmartFridge</div>
 
     <div class="caselle">
-        <p>In questa pagina ci saranno le ricette in base agli ingredienti selezionati:</p>
-
-        {% if ingredienti %}
-            <ul>
-                {% for ing in ingredienti %}
-                    <li>{{ ing }}</li>
-                {% endfor %}
-            </ul>
-        {% else %}
-            <p>Nessun ingrediente selezionato.</p>
-        {% endif %}
+        <p>in questa pagina ci saranno le ricette in base agli ingredienti selezionati</p>
     </div>
 
     <div class="centro">
