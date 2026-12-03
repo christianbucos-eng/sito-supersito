@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}SmartFridge{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+    <div class="titolo">SmartFridge</div>
+
+    <div class="menu">
+        {% for voce in menu %}
+            <a href="{{ url_for(voce.endpoint) }}">{{ voce.nome }}</a>
+        {% endfor %}
+    </div>
+
+    {% block content %}{% endblock %}
+
+</body>
+</html>
